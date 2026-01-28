@@ -17,6 +17,11 @@ export class AppController {
     const currentTime = Math.floor(Date.now() / 1000);
     const privilegeExpireTime = currentTime + expirationTimeInSeconds;
 
+
+    console.log('AGORA_APP_ID:', process.env.AGORA_APP_ID);
+    console.log('AGORA_APP_CERTIFICATE:', process.env.AGORA_APP_CERTIFICATE);
+
+
     const token = RtcTokenBuilder.buildTokenWithUid(
       appID,
       appCertificate,
